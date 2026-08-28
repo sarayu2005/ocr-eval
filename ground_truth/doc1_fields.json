@@ -1,0 +1,67 @@
+{
+  "_note": "DRAFT — verify against data/originals/doc1_scoped/*.png before use",
+  "document": "doc1",
+  "source_pdf": "DocScanner_Apr_21__2026_6-48_PM.pdf",
+  "document_quality": "phone-scanned, skewed, watermark bleed-through",
+  "registration_number": "MP09592020A1207397",
+  "registration_date": "17/03/2020",
+  "owners_sellers": [
+    {
+      "name": "सुमनऊर्फविध्या पाल (Suman @ Vidhya Pal)",
+      "father_or_husband_name": "पहलवान पाल (Pahalwan Pal)",
+      "relation": "daughter of Pahalwan Pal",
+      "age": 40
+    },
+    {
+      "name": "सोनीऊर्फसोनू पाल (Soni @ Sonu Pal)",
+      "father_or_husband_name": "शैतान पाल (Shaitan Pal)",
+      "relation": "wife of Shaitan Pal",
+      "age": 40
+    },
+    {
+      "name": "रविन्द्र पाल (Ravindra Pal)",
+      "father_or_husband_name": "शैतान पाल (Shaitan Pal)",
+      "relation": "son of Shaitan Pal, minor",
+      "age": 16
+    },
+    {
+      "name": "अंकित पाल (Ankit Pal)",
+      "father_or_husband_name": "शैतान पाल (Shaitan Pal)",
+      "relation": "son of Shaitan Pal, minor",
+      "age": 12
+    }
+  ],
+  "buyer": {
+    "name": "बारेलाल सिंह गुर्जर (Barelal Singh Gurjar)",
+    "father_name": "चित्रसेन गुर्जर (Chitrasen Gurjar)",
+    "age": 44
+  },
+  "survey_khasra_numbers": [
+    { "khasra_no": "120", "area": "0.33", "unit": "hectare" },
+    { "khasra_no": "121", "area": "0.10", "unit": "hectare" },
+    { "khasra_no": "122", "area": "0.47", "unit": "hectare" },
+    { "khasra_no": "123", "area": "0.35", "unit": "hectare" }
+  ],
+  "total_area_sold": { "value": "0.62", "unit": "hectare" },
+  "village": "बडगोर (Badgor / Badgaon)",
+  "village_name_discrepancy_note": "Page 15 of the source document spells the village as 'बाद्रोर' (Badror), differing from 'बडगोर' (Badgor) used on pages 1, 7, and 13 of the SAME document. This is a genuine inconsistency in the source, not a transcription error.",
+  "tehsil": "बडौनी (Badauni / Badoni)",
+  "district": "दतिया (Datia)",
+  "state": "मध्य प्रदेश (Madhya Pradesh)",
+  "sale_amount_rupees": 372000,
+  "stamp_duty_rupees": 24180,
+  "stamp_duty_breakdown": {
+    "govt_stamp_duty": 18600,
+    "janpad_duty": 3720,
+    "municipal_duty": 0,
+    "cess_upkar": 1860
+  },
+  "registration_fee_rupees": 11160,
+  "deed_purpose": "विक्रय पत्र कृषि भूमि (sale deed, agricultural land)",
+  "e_stamp_issuance_datetime": "16/03/2020 15:58:36",
+  "final_registration_confirmation": {
+    "date": "17/03/2020",
+    "registration_number": "MP09592020A1207397",
+    "total_pages": 22
+  }
+}

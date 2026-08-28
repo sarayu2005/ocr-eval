@@ -1,0 +1,43 @@
+{
+  "_note": "DRAFT — verify against data/originals/doc2_scoped/*.png before use",
+  "document": "doc2",
+  "source_pdf": "MP22IGR17182025A100906565__1_.pdf",
+  "document_quality": "clean digital e-stamp PDF",
+  "registration_number": "MP22IGR17182025A100906565",
+  "registration_date": "08-10-2025",
+  "owners_sellers": [
+    {
+      "name": "मातादीन जाटव (Matadeen Jatav)",
+      "father_or_husband_name": "मसल्ती (Masanti)",
+      "relation": "son of Masanti",
+      "age": 50
+    }
+  ],
+  "buyers": [
+    {
+      "name": "शिशुपाल जाटव (Shishupal Jatav)",
+      "father_name": "हरिराम जाटव (Hariram Jatav)",
+      "age": 32
+    },
+    {
+      "name": "विशाल जाटव (Vishal Jatav)",
+      "father_name": "हरिराम जाटव (Hariram Jatav)",
+      "age": 26
+    }
+  ],
+  "survey_khasra_numbers": [
+    { "khasra_no": "179", "total_area": "0.24", "transferred_area": "0.01", "unit": "hectare" },
+    { "khasra_no": "54/1", "total_area": "0.23", "transferred_area": "0.115", "unit": "hectare" },
+    { "khasra_no": "54/3", "total_area": "0.04", "transferred_area": "0.02", "unit": "hectare" },
+    { "khasra_no": "180", "total_area": "0.45", "transferred_area": "0.02", "unit": "hectare" }
+  ],
+  "total_transferred_area": { "value": "0.165", "unit": "hectare" },
+  "village": "सहीडाकला / Sahida Kalan (SAHIDAKALA)",
+  "tehsil": "बडौनी / BADONI",
+  "district": "दतिया / Datia",
+  "state": "मध्य प्रदेश (Madhya Pradesh)",
+  "sale_amount_rupees": 208000,
+  "guideline_value_rupees": 208100,
+  "stamp_duty_rupees": 13527,
+  "registration_fee_rupees": 6243
+}

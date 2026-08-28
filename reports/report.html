@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>OCR Evaluation Report</title>
+<style>
+body { font-family: sans-serif; margin: 2rem; }
+table { border-collapse: collapse; margin-bottom: 2rem; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; font-size: 0.9rem; }
+th { background: #eee; }
+h2 { margin-top: 2.5rem; }
+</style></head><body>
+<h1>OCR Evaluation Report</h1>
+<p>Generated: 2026-08-27T10:21:59 &mdash;
+Tool under test: Tesseract 5.3.4 (lang=hin+eng)</p>
+
+<h2>Original (non-degraded) — per page</h2>
+<table><tr><th>Page</th><th>CER</th><th>WER</th><th>Unfaithful token rate</th></tr>
+<tr><td>doc1_p1_regcert</td><td>19.1%</td><td>47.8%</td><td>9.2%</td></tr><tr><td>doc1_p5_estamp</td><td>29.4%</td><td>61.6%</td><td>18.7%</td></tr><tr><td>doc1_p7_deedbody</td><td>28.2%</td><td>55.2%</td><td>7.0%</td></tr><tr><td>doc1_p13_khasra</td><td>53.1%</td><td>96.9%</td><td>21.1%</td></tr><tr><td>doc1_p15_fieldtable</td><td>46.5%</td><td>69.2%</td><td>10.7%</td></tr><tr><td>doc1_p22_finalseal</td><td>21.1%</td><td>72.2%</td><td>21.7%</td></tr><tr><td>doc2_p1_regdetails</td><td>24.2%</td><td>34.4%</td><td>0.7%</td></tr><tr><td>doc2_p2_regnumber</td><td>6.2%</td><td>11.9%</td><td>0.0%</td></tr><tr><td>doc2_p3_seller</td><td>3.1%</td><td>8.8%</td><td>2.0%</td></tr><tr><td>doc2_p4_buyers</td><td>2.3%</td><td>11.3%</td><td>0.6%</td></tr><tr><td>doc2_p5_valuation</td><td>13.3%</td><td>26.9%</td><td>2.6%</td></tr>
+</table>
+
+<h2>Degradation impact — CER by variant</h2>
+<table><tr><th>Page</th><th>skew</th><th>low_contrast</th><th>blur</th><th>noise</th><th>jpeg_compressed</th><th>combined</th></tr>
+<tr><td>doc1_p1_regcert</td><td>60.1%</td><td>20.8%</td><td>18.9%</td><td>19.8%</td><td>16.4%</td><td>44.1%</td></tr><tr><td>doc1_p5_estamp</td><td>26.8%</td><td>61.7%</td><td>24.8%</td><td>37.0%</td><td>28.1%</td><td>43.8%</td></tr><tr><td>doc1_p7_deedbody</td><td>39.2%</td><td>29.9%</td><td>24.6%</td><td>25.8%</td><td>27.9%</td><td>37.9%</td></tr><tr><td>doc1_p13_khasra</td><td>86.7%</td><td>57.1%</td><td>54.6%</td><td>56.3%</td><td>59.9%</td><td>83.9%</td></tr><tr><td>doc1_p15_fieldtable</td><td>90.9%</td><td>75.7%</td><td>67.2%</td><td>74.8%</td><td>66.9%</td><td>93.3%</td></tr><tr><td>doc1_p22_finalseal</td><td>30.1%</td><td>12.3%</td><td>21.1%</td><td>16.8%</td><td>13.1%</td><td>77.3%</td></tr><tr><td>doc2_p1_regdetails</td><td>20.5%</td><td>24.4%</td><td>5.5%</td><td>24.4%</td><td>25.9%</td><td>16.5%</td></tr><tr><td>doc2_p2_regnumber</td><td>9.1%</td><td>6.3%</td><td>5.6%</td><td>7.3%</td><td>5.8%</td><td>23.7%</td></tr><tr><td>doc2_p3_seller</td><td>6.9%</td><td>4.1%</td><td>3.6%</td><td>3.0%</td><td>4.1%</td><td>12.7%</td></tr><tr><td>doc2_p4_buyers</td><td>86.2%</td><td>58.5%</td><td>8.1%</td><td>58.5%</td><td>59.3%</td><td>16.2%</td></tr><tr><td>doc2_p5_valuation</td><td>34.5%</td><td>27.4%</td><td>26.6%</td><td>28.1%</td><td>29.0%</td><td>29.1%</td></tr>
+</table>
+
+<h2>Field-level extraction (document level)</h2>
+<table><tr><th>Doc</th><th>Field</th><th>Ground truth</th><th>Extracted</th><th>Match/Recall</th></tr>
+<tr><td>doc1</td><td>registration_number</td><td>MP09592020A1207397</td><td>MP09592020A207397</td><td>✗</td></tr><tr><td>doc1</td><td>khasra_numbers</td><td>['120', '121', '122', '123']</td><td>['2', '20', '22', '23']</td><td>0%</td></tr><tr><td>doc2</td><td>registration_number</td><td>MP22IGR17182025A100906565</td><td>MP22IGR782025A00906565</td><td>✗</td></tr><tr><td>doc2</td><td>khasra_numbers</td><td>['179', '180', '54/1', '54/3']</td><td>['79']</td><td>0%</td></tr>
+</table>
+
+<h2>Faithfulness — example flagged tokens</h2>
+<p>OCR tokens with no reasonably similar match anywhere in the page's ground truth
+(possible hallucination/rewrite rather than a simple misread).</p>
+<table><tr><th>Page</th><th>OCR token</th><th>Closest GT token</th><th>Similarity</th></tr>
+<tr><td>doc1_p1_regcert</td><td>Ry</td><td>by</td><td>0.5</td></tr><tr><td>doc1_p1_regcert</td><td>सर</td><td>करने</td><td>0.333</td></tr><tr><td>doc1_p1_regcert</td><td>सेट</td><td>स्टाम्प</td><td>0.4</td></tr><tr><td>doc1_p1_regcert</td><td>अप...</td><td>उप</td><td>0.286</td></tr><tr><td>doc1_p1_regcert</td><td>X</td><td>रजिस्ट्रीकरण</td><td>0.0</td></tr><tr><td>doc1_p5_estamp</td><td>स्उपदलघपककेवित</td><td>सम्पत्ति</td><td>0.364</td></tr><tr><td>doc1_p5_estamp</td><td>-</td><td>है.-</td><td>0.4</td></tr><tr><td>doc1_p5_estamp</td><td>X</td><td>रजिस्ट्रीकरण</td><td>0.0</td></tr><tr><td>doc1_p5_estamp</td><td>e</td><td>dubey</td><td>0.333</td></tr><tr><td>doc1_p5_estamp</td><td>o</td><td>colony</td><td>0.286</td></tr><tr><td>doc1_p7_deedbody</td><td>डुगयु-</td><td>आयु</td><td>0.444</td></tr><tr><td>doc1_p7_deedbody</td><td>il</td><td>in</td><td>0.5</td></tr><tr><td>doc1_p7_deedbody</td><td>L</td><td>रजिस्ट्रीकरण</td><td>0.0</td></tr><tr><td>doc1_p7_deedbody</td><td>शिविए</td><td>राशि</td><td>0.444</td></tr><tr><td>doc1_p7_deedbody</td><td>A</td><td>MP09592020A1207397</td><td>0.105</td></tr><tr><td>doc1_p13_khasra</td><td>चिनह</td><td>पश्चिम</td><td>0.4</td></tr><tr><td>doc1_p13_khasra</td><td>--</td><td>120-121-122-123</td><td>0.235</td></tr><tr><td>doc1_p13_khasra</td><td>Ao</td><td>of</td><td>0.5</td></tr><tr><td>doc1_p13_khasra</td><td>स्ंड</td><td>खण्ड</td><td>0.5</td></tr><tr><td>doc1_p13_khasra</td><td>निकल</td><td>जिला</td><td>0.5</td></tr><tr><td>doc1_p15_fieldtable</td><td>८८2</td><td>20</td><td>0.4</td></tr><tr><td>doc1_p15_fieldtable</td><td>ललित</td><td>सिंचित</td><td>0.4</td></tr><tr><td>doc1_p15_fieldtable</td><td>तहसील_...............</td><td>तहसील</td><td>0.385</td></tr><tr><td>doc1_p15_fieldtable</td><td>छ200ाए</td><td>20</td><td>0.5</td></tr><tr><td>doc1_p15_fieldtable</td><td>बम</td><td>मध्य</td><td>0.333</td></tr><tr><td>doc1_p22_finalseal</td><td>%</td><td>रजिस्ट्रीकरण</td><td>0.0</td></tr><tr><td>doc1_p22_finalseal</td><td>i</td><td>shrivastava</td><td>0.167</td></tr><tr><td>doc1_p22_finalseal</td><td>P</td><td>MP09592020A1207397</td><td>0.105</td></tr><tr><td>doc1_p22_finalseal</td><td>o</td><td>ashok</td><td>0.333</td></tr><tr><td>doc1_p22_finalseal</td><td>i</td><td>shrivastava</td><td>0.167</td></tr><tr><td>doc2_p1_regdetails</td><td>₹</td><td>पंजीयन</td><td>0.0</td></tr><tr><td>doc2_p1_regdetails</td><td>73</td><td>37</td><td>0.5</td></tr><tr><td>doc2_p3_seller</td><td>.</td><td>sampada.mpigr.gov.in</td><td>0.095</td></tr><tr><td>doc2_p3_seller</td><td>उजझजजजजाप48</td><td>जनजाति</td><td>0.353</td></tr><tr><td>doc2_p3_seller</td><td>हे</td><td>हम</td><td>0.5</td></tr><tr><td>doc2_p4_buyers</td><td>हे</td><td>के</td><td>0.5</td></tr><tr><td>doc2_p5_valuation</td><td>४</td><td>पंजीयन</td><td>0.0</td></tr><tr><td>doc2_p5_valuation</td><td>₹</td><td>पंजीयन</td><td>0.0</td></tr><tr><td>doc2_p5_valuation</td><td>₹3</td><td>37</td><td>0.5</td></tr><tr><td>doc2_p5_valuation</td><td>र्0</td><td>पूर्ण</td><td>0.5</td></tr><tr><td>doc2_p5_valuation</td><td>39</td><td>37</td><td>0.5</td></tr>
+</table>
+
+</body></html>
