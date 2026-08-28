@@ -1,4 +1,4 @@
-# OCR Evaluation Pipeline — Kalpit AI Testing Assignment
+# OCR Evaluation Pipeline
 
 Evaluation pipeline for OCR accuracy, field-level correctness, faithfulness,
 and robustness on the two provided land-registry sample documents.
